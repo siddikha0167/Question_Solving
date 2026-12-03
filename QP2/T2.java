@@ -1,0 +1,21 @@
+package QP2;
+import java.util.*;
+public class T2 {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter a character :");
+        int ch=sc.next().charAt(0);
+        if(ch>='A' && ch<='Z'){
+            System.out.println("Capital charecter...");
+        }else if(ch>='a' && ch<='z'){
+            System.out.println("Small charecter....");
+        }else if(ch>='0' && ch<='9'){
+            System.out.println("Digit....");
+        }
+        else{
+            System.out.println("Special charecter....");
+        }
+    }
+}
+
+
